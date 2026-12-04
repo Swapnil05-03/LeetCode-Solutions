@@ -284,6 +284,7 @@ Feel free to explore the solutions, suggest improvements, or discuss alternative
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
@@ -498,6 +499,7 @@ Feel free to explore the solutions, suggest improvements, or discuss alternative
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
