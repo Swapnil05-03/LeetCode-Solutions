@@ -7,7 +7,6 @@ class Solution {
             map.put(nums[i], i);
         }
         for(int i = 0; i < arr.length; i++){
-
             int oldVal = arr[i][0];
             int newVal = arr[i][1];
 
