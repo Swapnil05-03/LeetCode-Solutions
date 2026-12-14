@@ -30,6 +30,8 @@ class Solution {
         // }
         // return water;
 
+        //OR
+        
         int n = height.length;
         int left = 0;
         int right = n-1;
