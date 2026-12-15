@@ -92,6 +92,7 @@ Feel free to explore the solutions, suggest improvements, or discuss alternative
 | [1154-day-of-the-year](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1154-day-of-the-year) |
 | [1175-prime-arrangements](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1175-prime-arrangements) |
 | [1185-day-of-the-week](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1185-day-of-the-week) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1360-number-of-days-between-two-dates](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1360-number-of-days-between-two-dates) |
 | [1399-count-largest-group](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1399-count-largest-group) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1742-maximum-number-of-balls-in-a-box) |
@@ -219,6 +220,7 @@ Feel free to explore the solutions, suggest improvements, or discuss alternative
 | [0977-squares-of-a-sorted-array](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1288-remove-covered-intervals](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
@@ -461,6 +463,7 @@ Feel free to explore the solutions, suggest improvements, or discuss alternative
 | [0682-baseball-game](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
 | [1103-distribute-candies-to-people](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1103-distribute-candies-to-people) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
