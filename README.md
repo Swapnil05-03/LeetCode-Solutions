@@ -166,6 +166,7 @@ Feel free to explore the solutions, suggest improvements, or discuss alternative
 | [0014-longest-common-prefix](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0035-search-insert-position](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0054-spiral-matrix](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
@@ -298,6 +299,7 @@ Feel free to explore the solutions, suggest improvements, or discuss alternative
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0300-longest-increasing-subsequence](https://github.com/Swapnil05-03/LeetCode-Solutions/tree/master/0300-longest-increasing-subsequence) |
